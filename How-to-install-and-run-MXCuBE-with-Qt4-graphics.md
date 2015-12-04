@@ -51,5 +51,3 @@ To launch gui builder add -d before -qt4 argument. For example:
 PATH_TO_MXCUBE/bin/mxcube --hardwareRepository=PATH_TO_MXCUBE/ExampleFiles/HardwareObjects.xml -d -qt4
 ```
 In gui builder it is possible to add, edit or remove bricks. Change brick parameters, edit signals and slots between bricks. More about gui builder you can find here:
-
-## User manual
