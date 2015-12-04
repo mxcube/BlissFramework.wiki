@@ -7,7 +7,7 @@ MXCuBE has been tested with:
 
 ### Getting code from git
 
-MXCuBE is organized in three submodules. To get whole code execute:
+To get MXCuBE code execute:
 
 ```git
 git clone https://github.com/mxcube/mxcube.git mxcube-2
@@ -16,6 +16,11 @@ git checkout <latest_tag>
 git submodule init
 git submodule update
 ```
+
+MXCuBE is organized in three submodules:
+1. [BlissFramework] (https://github.com/mxcube/BlissFramework.git)  
+2. Har
+3.
 
 ### Python dependecies
 
