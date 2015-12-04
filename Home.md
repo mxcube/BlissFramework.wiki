@@ -13,6 +13,7 @@ MXCuBE is organized in three submodules. To get whole code execute:
 
 ```git
 git clone https://github.com/mxcube/mxcube.git mxcube-2
+cd mxcube-2
 git checkout <latest_tag>
 git submodule init
 git submodule update
