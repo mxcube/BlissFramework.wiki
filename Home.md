@@ -22,21 +22,32 @@ git submodule update
 ### Python dependecies
 
 * Python (>= 2.6)
-* Qt4 and PyQt
+* [Qt4] (http://doc.qt.io/qt-4.8/) and [PyQt] (https://riverbankcomputing.com/software/pyqt/intro) 
 * [louie (pydispatcher)](https://pypi.python.org/pypi/Louie/1.1)
 * [gevent >= 1.0RC2](https://github.com/downloads/surfly/gevent/gevent-1.0rc2.tar.gz)
 * [PyChooch](http://github.com/mxcube/pychooch)
 * [PyMca](http://sourceforge.net/projects/pymca/)
 * [jsonpickle](https://pypi.python.org/pypi/jsonpickle/0.7.0)
-* scipy stack
+* [scipy stack] (http://www.scipy.org/install.html)
 
-If Debian system used then dependencies can be obtained with command:
+If Ubuntu/Debian used then dependencies can be obtained with command:
 
 ```
 sudo apt-get install python-qt4, python-gevent, python-louie, python-jsonpickle, python-numpy, python-scipy, python-matplotlib, python-suds, pymca 
 ```
-
 ### Running code
+
+Edit run_mxcube.csh script located in bin directory to run MXCuBE with default parameters:
+```
+PATH_TO_MXCUBE/bin/mxcube --hardwareRepository=PATH_TO_MXCUBE/ExampleFiles/HardwareObjects.xml -qt4
+```
+In this case MXCuBE will start in Qt4 mode with GUI definition file Qt4_example_mxcube.gui.
+It is possible to adjust script by defining gui configuration file, additional directories for bricks and hardware objects. For example:
+```
+PATH_TO_MXCUBE/bin/mxcube PATH_TO_GUI_FILE --hardwareRepository=PATH_TO_XML_FILES  --hardwareObjectsDirs=PATHs_TO_ADDITIONAL_HARDWARE_OBJECTS --bricksDirs=PATHS_TO_ADDITIONAL_BRICKS -qt4
+```
+
+
 ### GUI builder
 
 ## User manual
