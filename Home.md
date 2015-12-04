@@ -3,7 +3,9 @@ In this page a sequence how to get software code, install dependencies and execu
 
 ## How to install and run MXCuBE with Qt4 graphics
 
-MXCuBE has been tested on a linux and mac os.
+MXCuBE has been tested with:
+* Linux: Ubuntu 10, 12, 14 (with gnome and kde) and Centos
+* Macos.
 
 ### Getting code from git
 
