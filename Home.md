@@ -27,9 +27,11 @@ git submodule update
 * [jsonpickle](https://pypi.python.org/pypi/jsonpickle/0.7.0)
 * scipy stack
 
-If ubuntu used then dependencies can be obtained with command:
+If Debian system used then dependencies can be obtained with command:
 
+```
 sudo apt-get install python-qt4, python-gevent, python-louie, python-jsonpickle, python-numpy, python-scipy, python-matplotlib, python-suds, pymca 
+```
 
 ### Running code
 ### GUI builder
