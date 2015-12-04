@@ -47,7 +47,11 @@ It is possible to adjust script by defining gui configuration file, additional d
 PATH_TO_MXCUBE/bin/mxcube PATH_TO_GUI_FILE --hardwareRepository=PATH_TO_XML_FILES  --hardwareObjectsDirs=PATHs_TO_ADDITIONAL_HARDWARE_OBJECTS --bricksDirs=PATHS_TO_ADDITIONAL_BRICKS -qt4
 ```
 
-
 ### GUI builder
+To launch gui builder add -d before -qt4 argument. For example:
+```
+PATH_TO_MXCUBE/bin/mxcube --hardwareRepository=PATH_TO_MXCUBE/ExampleFiles/HardwareObjects.xml -d -qt4
+```
+In gui builder it is possible to add, edit or remove bricks. Change brick parameters, edit signals and slots between bricks. More about gui builder you can find here:
 
 ## User manual
