@@ -84,8 +84,9 @@ More info:
 Use **mxcube** script file located in **bin** directory with 
 command line arguments to launch MXCuBE. 
 
-.. note::
+```
    Last command line argument has to indicate qt version (**-qt3** or **-qt4**). 
+```
 
 ```bash
    Usage: mxcube <GUI definition file> [options] [-qt3 or -qt4]
