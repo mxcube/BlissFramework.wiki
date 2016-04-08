@@ -10,7 +10,7 @@ Tested with:
 
 ## 1. Git repository
 
-The MXCuBE is hosten in several git projects that all together can be found `here <https://github.com/mxcube/mxcube>`_
+The MXCuBE is hosten in several git projects that all together can be found at https://github.com/mxcube/mxcube.
 The repository for Qt version is organized in three submodules:
 
 * [HardwareRepository] (https://github.com/mxcube/HardwareRepository.git)
